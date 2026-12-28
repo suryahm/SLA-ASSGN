@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Box Model with Image and Content</title>
+
+  <style>
+    /* wrapper only exists to show the margin area in orange */
+    .margin-area {
+      background-color: #f5cba7;
+      display: inline-block;
+    }
+
+    .box {
+      border: 6px solid black;       
+      padding: 25px;                  
+      margin: 30px;                   
+      background-color: #abebc6;      
+    }
+
+    .content {
+      width: 250px;                   
+      background-color: white;        
+    }
+
+    .content img {
+      width: 150px;
+      height: 200px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Box Model with Image and Content</h1>
+
+  <div class="margin-area">
+    <div class="box">
+      <div class="content">
+        <img src="mug.jpg" alt="Box model image">
+        <h2>Cherry Print Mug</h2>
+        <p>This is the content area. It has an image, a heading and a paragraph.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>What each colour means</h3>
+  <ul>
+    <li><b>White</b> - Content (image + text), width 250px</li>
+    <li><b>Green</b> - Padding, 25px</li>
+    <li><b>Black</b> - Border, 6px</li>
+    <li><b>Orange</b> - Margin, 30px</li>
+  </ul>
+
+</body>
+</html>
