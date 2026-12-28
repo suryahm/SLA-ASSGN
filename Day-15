@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Console Tasks</title>
+</head>
+<body>
+
+  <h1>JavaScript Console Tasks</h1>
+  <p>Open the browser console (F12 and click Console) to see the output.</p>
+  <p>Red error messages in Task 2 and Task 3 are expected. Those errors are the task.</p>
+
+
+  <!-- ===================================================== -->
+  <!-- Task 1: Print values with console.log                 -->
+  <!-- ===================================================== -->
+  <script>
+    console.log("----- Task 1 -----");
+    console.log("Hello, World!");
+    console.log(42);
+    console.log("The value is:", 42);
+  </script>
+
+
+  <!-- ===================================================== -->
+  <!-- Task 2: let and const                                 -->
+  <!-- ===================================================== -->
+  <script>
+    console.log("----- Task 2 -----");
+
+    let age = 25;
+    console.log(age);     // 25
+
+    age = 30;             // let can be changed
+    console.log(age);     // 30
+
+    const pi = 3.14159;
+    console.log(pi);      // 3.14159
+
+    // const cannot be changed -> TypeError (this stops only this script block)
+    pi = 3;
+  </script>
+
+
+  <!-- ===================================================== -->
+  <!-- Task 3: Re-declaration rules                          -->
+  <!-- Each example is in its own script tag, because a      -->
+  <!-- SyntaxError stops the whole script block it is in.    -->
+  <!-- ===================================================== -->
+
+  <!-- 3.1 var allows re-declaration -->
+  <script>
+    console.log("----- Task 3 -----");
+    var x = 10;
+    var x = 20;
+    console.log(x);       // 20, no error
+  </script>
+
+  <!-- 3.2 let does not allow re-declaration -->
+  <script>
+    let y = 10;
+    let y = 20;           // SyntaxError: Identifier 'y' has already been declared
+  </script>
+
+  <!-- 3.3 const does not allow re-declaration -->
+  <script>
+    const z = 10;
+    const z = 20;         // SyntaxError: Identifier 'z' has already been declared
+  </script>
+
+
+  <!-- ===================================================== -->
+  <!-- Task 4: typeof                                        -->
+  <!-- ===================================================== -->
+  <script>
+    console.log("----- Task 4 -----");
+
+    let userName = "Kumar";
+    let userAge = 25;
+    let isActive = true;
+    let score;
+    let empty = null;
+
+    console.log(typeof userName);   // string
+    console.log(typeof userAge);    // number
+    console.log(typeof isActive);   // boolean
+    console.log(typeof score);      // undefined
+    console.log(typeof empty);      // object (this is a known bug in JavaScript, null is not really an object)
+  </script>
+
+
+  <!-- ===================================================== -->
+  <!-- Task 5: 10 variables each with var, let and const     -->
+  <!-- ===================================================== -->
+  <script>
+    console.log("----- Task 5: 10 variables using var -----");
+
+    var firstName = "Arun";
+    var lastName = "Kumar";
+    var city = "Chennai";
+    var state = "Tamil Nadu";
+    var country = "India";
+    var college = "ABC College";
+    var course = "MCA";
+    var rollNo = 101;
+    var section = "A";
+    var mobile = 9876543210;
+
+    console.log(firstName);
+    console.log(lastName);
+    console.log(city);
+    console.log(state);
+    console.log(country);
+    console.log(college);
+    console.log(course);
+    console.log(rollNo);
+    console.log(section);
+    console.log(mobile);
+
+
+    console.log("----- Task 5: 10 variables using let -----");
+
+    let itemCount = 5;
+    let temperature = 32;
+    let balance = 2500;
+    let level = 1;
+    let speed = 60;
+    let height = 170;
+    let weight = 65;
+    let distance = 12.5;
+    let rating = 4.5;
+    let steps = 8000;
+
+    console.log(itemCount);
+    console.log(temperature);
+    console.log(balance);
+    console.log(level);
+    console.log(speed);
+    console.log(height);
+    console.log(weight);
+    console.log(distance);
+    console.log(rating);
+    console.log(steps);
+
+
+    console.log("----- Task 5: 10 variables using const -----");
+
+    const PI_VALUE = 3.14159;
+    const DAYS_IN_WEEK = 7;
+    const MONTHS_IN_YEAR = 12;
+    const HOURS_IN_DAY = 24;
+    const MAX_USERS = 100;
+    const MIN_AGE = 18;
+    const TAX_RATE = 0.18;
+    const CURRENCY = "INR";
+    const COUNTRY_CODE = "+91";
+    const SITE_NAME = "MyWebsite";
+
+    console.log(PI_VALUE);
+    console.log(DAYS_IN_WEEK);
+    console.log(MONTHS_IN_YEAR);
+    console.log(HOURS_IN_DAY);
+    console.log(MAX_USERS);
+    console.log(MIN_AGE);
+    console.log(TAX_RATE);
+    console.log(CURRENCY);
+    console.log(COUNTRY_CODE);
+    console.log(SITE_NAME);
+  </script>
+
+</body>
+</html>
