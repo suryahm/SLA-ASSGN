@@ -35,3 +35,57 @@
 
 </body>
 </html>
+
+
+----------PROFILE CARD--------------
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Profile Cards</title>
+
+  <style>
+    body {
+      background-color: #dfe6e9;
+    }
+
+    .profile-card {
+      width: 250px;                      
+      height: 430px;                      
+      padding: 10px 20px 30px 40px;       
+      border-style: solid;
+      border-color: #2c3e50;
+      border-width: 2px 6px 10px 4px;    
+      margin: 20px;                       
+      background-color: white;
+      display: inline-block;              
+      vertical-align: top;
+    }
+
+    .profile-card img {
+      width: 120px;
+      height: 120px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <h2>Arun Kumar</h2>
+    <img src="https://picsum.photos/id/64/120/120" alt="Profile image">
+    <p><b>Course:</b> MCA</p>
+    <p><b>Email:</b> arun@example.com</p>
+    <p>Interested in web development and likes building small projects.</p>
+  </div>
+
+  <div class="profile-card">
+    <h2>Divya Priya</h2>
+    <img src="https://picsum.photos/id/65/120/120" alt="Profile image">
+    <p><b>Course:</b> BCA</p>
+    <p><b>Email:</b> divya@example.com</p>
+    <p>Likes learning about databases and enjoys solving coding problems.</p>
+  </div>
+
+</body>
+</html>
+
